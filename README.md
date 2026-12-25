@@ -72,4 +72,6 @@ O pipeline foi concebido para serviços gratuitos dentro das respectivas cotas. 
 
 ## Licença
 
-Antes de publicar, o titular do projeto deve escolher a licença para o próprio código. Nenhuma licença foi atribuída automaticamente; publicação sem licença não concede a terceiros direitos amplos de reutilização. A indicação de inspiração visual presente no código permanece em [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+O código próprio deste projeto está disponível sob a [licença MIT](LICENSE). Você pode usar, modificar e redistribuir o código, inclusive comercialmente, desde que preserve o aviso de copyright e a licença. O software é fornecido sem garantias.
+
+Componentes e materiais de terceiros permanecem sujeitos às respectivas condições; consulte [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
