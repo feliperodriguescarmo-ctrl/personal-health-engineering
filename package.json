@@ -1,0 +1,6 @@
+{
+ "name":"caderno-de-carga-saude",
+ "version":"0.1.0",
+ "private":true,
+ "scripts":{"test":"node --test tests/*.test.cjs","build":"node scripts/build-worker.mjs","demo":"node scripts/demo-server.mjs"}
+}

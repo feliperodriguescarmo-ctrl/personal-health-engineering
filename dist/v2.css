@@ -1,0 +1,39 @@
+:root{--glow:#dafd7052}
+#savebar{min-height:33px;display:flex;align-items:center;justify-content:space-between;gap:5px 9px;flex-wrap:wrap;font-size:.8rem;color:var(--muted);padding:4px 1px}
+#savebar.warning{color:#ffd29e;background:#332719;padding:7px 9px;border-radius:9px;border:1px solid #76502c;margin:5px 0;position:sticky;top:0;z-index:2}
+#savebar button{font-size:.78rem}#savebar small{font-size:.75rem}
+.train-summary{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0 13px}
+.train-summary h1{font-size:clamp(1.55rem,6.6vw,2.3rem);margin:.12em 0}.train-summary small{display:block}
+.focus-ex{border-color:#627451;background:linear-gradient(155deg,#232d27,#181f20 65%);box-shadow:0 0 0 1px #bdd78a10}
+.focus-ex>.kicker{margin:0 0 8px}.focus-ex .ex-head{margin-bottom:6px}
+.exercise-control{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}.exercise-control p{overflow-wrap:anywhere}.exercise-control button{font-size:.82rem;color:var(--amber);border-color:#60503f}
+.exercise.compact{padding:0}.entry-open{width:100%;display:flex;align-items:center;gap:9px;text-align:left;border:0;background:none;padding:8px}.entry-open>.info{min-width:0;flex:1}.entry-open .thumb{width:49px;height:43px}.entry-open .thumb svg{width:44px;height:38px}.micro{font:.75rem var(--mono);color:var(--muted)}
+.next-set{background:#35423150;border-radius:10px;outline:1px solid #a7c56a54}.set{padding:5px 3px}.set .badge{font-size:.8rem}.set input{font-size:1rem}.set .iconbtn[aria-pressed=false]{color:#889486}.set .iconbtn[aria-pressed=true]{animation:log-confirm .23s ease-out}.set-wrap{margin-bottom:2px}.set-wrap:focus-within .next-set{outline-color:var(--lime)}.input-error{display:block;color:#ffbfab;padding:0 4px}.input-error:empty,.quick-slot:empty{display:none}
+.quick-slot button{margin:0 0 2px 6px;color:var(--lime);font-size:.8rem}.train-tools{margin-top:12px}.session-tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.filter-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.filter-label{display:grid;gap:4px;font-size:.88rem;color:var(--muted);min-width:0}.filter-label select{font-size:1rem}.filter-label textarea{width:100%;resize:vertical;min-height:95px;font:inherit;color:var(--fg);background:var(--panel2);border:1px solid var(--line);border-radius:11px;padding:10px}
+.include,.template-checks label{display:flex;align-items:center;gap:8px;font-size:.95rem}.include{margin:8px 0}.template-checks{margin-bottom:10px}.include input,.template-checks input{width:19px;margin:0 4px;accent-color:var(--lime)}
+.comparison{margin:10px 0;font-size:.94rem}.metric-note{margin-top:9px}.barcol b{font-weight:700;font-size:.7rem;color:#12190c}.barcol div[style="height:0%"] b{display:none}.point-list{padding-left:20px;font-size:.88rem}.point-list li{margin-top:4px}.order-item{padding:8px;border:1px solid var(--line);border-radius:10px}.order-item .actions{margin-top:4px}
+@keyframes log-confirm{50%{box-shadow:0 0 0 4px var(--glow)}}@media(prefers-reduced-motion:reduce){.set .iconbtn[aria-pressed=true]{animation:none}}@media(max-width:360px){.train-summary h1{font-size:1.42rem}.filter-grid{grid-template-columns:1fr}.focus-ex{padding:9px}.set{gap:4px}}
+.pick-section{font-size:.84rem;color:var(--muted);margin:14px 0 5px;font-family:var(--mono)}
+
+.cardio-location { border: 0; padding: 0; margin: 0 0 8px; min-width: 0; }
+.cardio-location legend { color: var(--muted); font-size: .875rem; margin-bottom: 6px; }
+.cardio-location-options { display: flex; flex-wrap: wrap; gap: 6px; }
+.cardio-location-options label { position: relative; flex: 1 0 auto; }
+.cardio-location-options input { position: absolute; width: 1px; height: 1px; min-height: 0; opacity: 0; }
+.cardio-location-options span {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  padding: 4px 9px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-size: .875rem;
+  cursor: pointer;
+}
+.cardio-location-options input:checked + span { color: var(--lime); border-color: var(--lime); background: #354231; }
+.cardio-location-options input:focus-visible + span { outline: 2px solid var(--lime); outline-offset: 2px; }
+.cardio-location:disabled span { cursor: default; }
+
+.routine-gym { display: grid; gap: 5px; margin-bottom: 9px; color: var(--muted); font-size: .875rem; }
+.routine-gym select { min-height: 44px; font-size: 1rem; }

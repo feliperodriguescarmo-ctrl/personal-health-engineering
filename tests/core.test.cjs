@@ -1,0 +1,13 @@
+const {test}=require('node:test');
+const assert=require('node:assert/strict');
+const C=require('../dist/core.js');
+const cat=[{id:'bar',kind:'bar'},{id:'run',kind:'cardio'}], kinds=['bar','cardio'], plans=['A','B','C','D','E'];
+const set=(kg='12.5',reps='10',warm=false,done=true)=>({kg,reps,warm,done});
+const session=(sets)=>({plan:'A',finished:true,entries:[{id:'bar',sets}]});
+const backup=(days,version=2)=>({version,days,custom:[],favorites:['bar'],templates:{A:['bar'],B:[],C:[],D:[],E:[]}});
+const validate=(b)=>C.validate(b,cat,kinds,plans);
+test('decimal with comma; rejects invalid and decimal reps',()=>{assert.equal(C.decimal('12,5'),'12.5');assert.equal(C.decimal('12,x'),null);assert.equal(C.decimal('8,5',true),null);assert.equal(C.decimal('0'),'0')});
+test('work volume excludes warmups and pending series',()=>{const s=session([set('8','10',true),set(),set('20','10',false,false)]);assert.equal(C.work(s).length,1);assert.equal(C.volume(C.work(s)),125);assert.equal(C.active(session([set('8','10',true)])),false)});
+test('strict dates and complete records; v1 remains importable',()=>{assert.equal(validate(backup({'2026-02-31':session([set()])})),false);assert.equal(validate(backup({'2026-02-28':session([set('','')])})),false);assert.equal(validate(backup({'2026-02-28':session([set('3','0')])})),false);assert.equal(validate(backup({'2026-02-28':session([set()])},1)),true)});
+test('v2 supports multiple same-day sessions and repeated cardio blocks',()=>{const c={plan:'E',finished:true,entries:[{id:'run',min:'10',km:'1.35',mode:'Esteira'},{id:'run',min:'9',km:'1.2',mode:''}]};const b=backup({'2026-12-11':session([set()]),'2026-12-11~b':c});assert.equal(validate(b),true);assert.equal(C.status(c),'Finalizado');assert.equal(C.dateOf('2026-12-11~b'),'2026-12-11');assert.equal(validate(JSON.parse(JSON.stringify(b))),true)});
+test('validates a five-year synthetic dataset',()=>{const days={};for(let i=0;i<1826;i++){const d=new Date(Date.UTC(2020,0,1+i)).toISOString().slice(0,10);days[d]=session([set(),set(),set()])}assert.equal(validate(backup(days)),true)});

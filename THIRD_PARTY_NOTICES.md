@@ -1,0 +1,2 @@
+# Referências
+O dashboard traz no próprio fonte a referência ao projeto health-dashboard, de andreugordillovazquez, https://github.com/andreugordillovazquez/health-dashboard (MIT), como inspiração de visualização. Este pacote preserva essa atribuição. Apple Watch, Apple Health, WorkoutKit, Google Drive, Apps Script, Cloudflare e ChatGPT são serviços/marcas de seus respectivos titulares; não são distribuídos neste ZIP.

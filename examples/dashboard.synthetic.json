@@ -1,0 +1,653 @@
+{
+  "current": {
+    "referenceDate": "2025-01-31",
+    "metrics": {
+      "sleep": {
+        "value": 450
+      },
+      "hrv": {
+        "value": 46
+      }
+    },
+    "status": "synthetic"
+  },
+  "trends": {
+    "daily": [
+      {
+        "day": "2025-01-01",
+        "last_metrics": {
+          "sleep_h": 7.5,
+          "hrv_ms": 41,
+          "fcr_bpm": 61,
+          "vo2": 35.03333333333333
+        },
+        "indicators": {
+          "SRF": {
+            "value": 71
+          },
+          "IEF_A": {
+            "value": 21
+          },
+          "IAA": {
+            "value": 26
+          }
+        }
+      },
+      {
+        "day": "2025-01-02",
+        "last_metrics": {
+          "sleep_h": 8.0,
+          "hrv_ms": 42,
+          "fcr_bpm": 60,
+          "vo2": 35.06666666666667
+        },
+        "indicators": {
+          "SRF": {
+            "value": 72
+          },
+          "IEF_A": {
+            "value": 22
+          },
+          "IAA": {
+            "value": 27
+          }
+        }
+      },
+      {
+        "day": "2025-01-03",
+        "last_metrics": {
+          "sleep_h": 7.0,
+          "hrv_ms": 43,
+          "fcr_bpm": 62,
+          "vo2": 35.1
+        },
+        "indicators": {
+          "SRF": {
+            "value": 73
+          },
+          "IEF_A": {
+            "value": 23
+          },
+          "IAA": {
+            "value": 28
+          }
+        }
+      },
+      {
+        "day": "2025-01-04",
+        "last_metrics": {
+          "sleep_h": 7.5,
+          "hrv_ms": 44,
+          "fcr_bpm": 61,
+          "vo2": 35.13333333333333
+        },
+        "indicators": {
+          "SRF": {
+            "value": 74
+          },
+          "IEF_A": {
+            "value": 24
+          },
+          "IAA": {
+            "value": 29
+          }
+        }
+      },
+      {
+        "day": "2025-01-05",
+        "last_metrics": {
+          "sleep_h": 8.0,
+          "hrv_ms": 45,
+          "fcr_bpm": 60,
+          "vo2": 35.166666666666664
+        },
+        "indicators": {
+          "SRF": {
+            "value": 75
+          },
+          "IEF_A": {
+            "value": 25
+          },
+          "IAA": {
+            "value": 25
+          }
+        }
+      },
+      {
+        "day": "2025-01-06",
+        "last_metrics": {
+          "sleep_h": 7.0,
+          "hrv_ms": 46,
+          "fcr_bpm": 62,
+          "vo2": 35.2
+        },
+        "indicators": {
+          "SRF": {
+            "value": 76
+          },
+          "IEF_A": {
+            "value": 26
+          },
+          "IAA": {
+            "value": 26
+          }
+        }
+      },
+      {
+        "day": "2025-01-07",
+        "last_metrics": {
+          "sleep_h": 7.5,
+          "hrv_ms": 47,
+          "fcr_bpm": 61,
+          "vo2": 35.233333333333334
+        },
+        "indicators": {
+          "SRF": {
+            "value": 77
+          },
+          "IEF_A": {
+            "value": 20
+          },
+          "IAA": {
+            "value": 27
+          }
+        }
+      },
+      {
+        "day": "2025-01-08",
+        "last_metrics": {
+          "sleep_h": 8.0,
+          "hrv_ms": 40,
+          "fcr_bpm": 60,
+          "vo2": 35.266666666666666
+        },
+        "indicators": {
+          "SRF": {
+            "value": 78
+          },
+          "IEF_A": {
+            "value": 21
+          },
+          "IAA": {
+            "value": 28
+          }
+        }
+      },
+      {
+        "day": "2025-01-09",
+        "last_metrics": {
+          "sleep_h": 7.0,
+          "hrv_ms": 41,
+          "fcr_bpm": 62,
+          "vo2": 35.3
+        },
+        "indicators": {
+          "SRF": {
+            "value": 79
+          },
+          "IEF_A": {
+            "value": 22
+          },
+          "IAA": {
+            "value": 29
+          }
+        }
+      },
+      {
+        "day": "2025-01-10",
+        "last_metrics": {
+          "sleep_h": 7.5,
+          "hrv_ms": 42,
+          "fcr_bpm": 61,
+          "vo2": 35.333333333333336
+        },
+        "indicators": {
+          "SRF": {
+            "value": 70
+          },
+          "IEF_A": {
+            "value": 23
+          },
+          "IAA": {
+            "value": 25
+          }
+        }
+      },
+      {
+        "day": "2025-01-11",
+        "last_metrics": {
+          "sleep_h": 8.0,
+          "hrv_ms": 43,
+          "fcr_bpm": 60,
+          "vo2": 35.36666666666667
+        },
+        "indicators": {
+          "SRF": {
+            "value": 71
+          },
+          "IEF_A": {
+            "value": 24
+          },
+          "IAA": {
+            "value": 26
+          }
+        }
+      },
+      {
+        "day": "2025-01-12",
+        "last_metrics": {
+          "sleep_h": 7.0,
+          "hrv_ms": 44,
+          "fcr_bpm": 62,
+          "vo2": 35.4
+        },
+        "indicators": {
+          "SRF": {
+            "value": 72
+          },
+          "IEF_A": {
+            "value": 25
+          },
+          "IAA": {
+            "value": 27
+          }
+        }
+      },
+      {
+        "day": "2025-01-13",
+        "last_metrics": {
+          "sleep_h": 7.5,
+          "hrv_ms": 45,
+          "fcr_bpm": 61,
+          "vo2": 35.43333333333333
+        },
+        "indicators": {
+          "SRF": {
+            "value": 73
+          },
+          "IEF_A": {
+            "value": 26
+          },
+          "IAA": {
+            "value": 28
+          }
+        }
+      },
+      {
+        "day": "2025-01-14",
+        "last_metrics": {
+          "sleep_h": 8.0,
+          "hrv_ms": 46,
+          "fcr_bpm": 60,
+          "vo2": 35.46666666666667
+        },
+        "indicators": {
+          "SRF": {
+            "value": 74
+          },
+          "IEF_A": {
+            "value": 20
+          },
+          "IAA": {
+            "value": 29
+          }
+        }
+      },
+      {
+        "day": "2025-01-15",
+        "last_metrics": {
+          "sleep_h": 7.0,
+          "hrv_ms": 47,
+          "fcr_bpm": 62,
+          "vo2": 35.5
+        },
+        "indicators": {
+          "SRF": {
+            "value": 75
+          },
+          "IEF_A": {
+            "value": 21
+          },
+          "IAA": {
+            "value": 25
+          }
+        }
+      },
+      {
+        "day": "2025-01-16",
+        "last_metrics": {
+          "sleep_h": 7.5,
+          "hrv_ms": 40,
+          "fcr_bpm": 61,
+          "vo2": 35.53333333333333
+        },
+        "indicators": {
+          "SRF": {
+            "value": 76
+          },
+          "IEF_A": {
+            "value": 22
+          },
+          "IAA": {
+            "value": 26
+          }
+        }
+      },
+      {
+        "day": "2025-01-17",
+        "last_metrics": {
+          "sleep_h": 8.0,
+          "hrv_ms": 41,
+          "fcr_bpm": 60,
+          "vo2": 35.56666666666667
+        },
+        "indicators": {
+          "SRF": {
+            "value": 77
+          },
+          "IEF_A": {
+            "value": 23
+          },
+          "IAA": {
+            "value": 27
+          }
+        }
+      },
+      {
+        "day": "2025-01-18",
+        "last_metrics": {
+          "sleep_h": 7.0,
+          "hrv_ms": 42,
+          "fcr_bpm": 62,
+          "vo2": 35.6
+        },
+        "indicators": {
+          "SRF": {
+            "value": 78
+          },
+          "IEF_A": {
+            "value": 24
+          },
+          "IAA": {
+            "value": 28
+          }
+        }
+      },
+      {
+        "day": "2025-01-19",
+        "last_metrics": {
+          "sleep_h": 7.5,
+          "hrv_ms": 43,
+          "fcr_bpm": 61,
+          "vo2": 35.63333333333333
+        },
+        "indicators": {
+          "SRF": {
+            "value": 79
+          },
+          "IEF_A": {
+            "value": 25
+          },
+          "IAA": {
+            "value": 29
+          }
+        }
+      },
+      {
+        "day": "2025-01-20",
+        "last_metrics": {
+          "sleep_h": 8.0,
+          "hrv_ms": 44,
+          "fcr_bpm": 60,
+          "vo2": 35.666666666666664
+        },
+        "indicators": {
+          "SRF": {
+            "value": 70
+          },
+          "IEF_A": {
+            "value": 26
+          },
+          "IAA": {
+            "value": 25
+          }
+        }
+      },
+      {
+        "day": "2025-01-21",
+        "last_metrics": {
+          "sleep_h": 7.0,
+          "hrv_ms": 45,
+          "fcr_bpm": 62,
+          "vo2": 35.7
+        },
+        "indicators": {
+          "SRF": {
+            "value": 71
+          },
+          "IEF_A": {
+            "value": 20
+          },
+          "IAA": {
+            "value": 26
+          }
+        }
+      },
+      {
+        "day": "2025-01-22",
+        "last_metrics": {
+          "sleep_h": 7.5,
+          "hrv_ms": 46,
+          "fcr_bpm": 61,
+          "vo2": 35.733333333333334
+        },
+        "indicators": {
+          "SRF": {
+            "value": 72
+          },
+          "IEF_A": {
+            "value": 21
+          },
+          "IAA": {
+            "value": 27
+          }
+        }
+      },
+      {
+        "day": "2025-01-23",
+        "last_metrics": {
+          "sleep_h": 8.0,
+          "hrv_ms": 47,
+          "fcr_bpm": 60,
+          "vo2": 35.766666666666666
+        },
+        "indicators": {
+          "SRF": {
+            "value": 73
+          },
+          "IEF_A": {
+            "value": 22
+          },
+          "IAA": {
+            "value": 28
+          }
+        }
+      },
+      {
+        "day": "2025-01-24",
+        "last_metrics": {
+          "sleep_h": 7.0,
+          "hrv_ms": 40,
+          "fcr_bpm": 62,
+          "vo2": 35.8
+        },
+        "indicators": {
+          "SRF": {
+            "value": 74
+          },
+          "IEF_A": {
+            "value": 23
+          },
+          "IAA": {
+            "value": 29
+          }
+        }
+      },
+      {
+        "day": "2025-01-25",
+        "last_metrics": {
+          "sleep_h": 7.5,
+          "hrv_ms": 41,
+          "fcr_bpm": 61,
+          "vo2": 35.833333333333336
+        },
+        "indicators": {
+          "SRF": {
+            "value": 75
+          },
+          "IEF_A": {
+            "value": 24
+          },
+          "IAA": {
+            "value": 25
+          }
+        }
+      },
+      {
+        "day": "2025-01-26",
+        "last_metrics": {
+          "sleep_h": 8.0,
+          "hrv_ms": 42,
+          "fcr_bpm": 60,
+          "vo2": 35.86666666666667
+        },
+        "indicators": {
+          "SRF": {
+            "value": 76
+          },
+          "IEF_A": {
+            "value": 25
+          },
+          "IAA": {
+            "value": 26
+          }
+        }
+      },
+      {
+        "day": "2025-01-27",
+        "last_metrics": {
+          "sleep_h": 7.0,
+          "hrv_ms": 43,
+          "fcr_bpm": 62,
+          "vo2": 35.9
+        },
+        "indicators": {
+          "SRF": {
+            "value": 77
+          },
+          "IEF_A": {
+            "value": 26
+          },
+          "IAA": {
+            "value": 27
+          }
+        }
+      },
+      {
+        "day": "2025-01-28",
+        "last_metrics": {
+          "sleep_h": 7.5,
+          "hrv_ms": 44,
+          "fcr_bpm": 61,
+          "vo2": 35.93333333333333
+        },
+        "indicators": {
+          "SRF": {
+            "value": 78
+          },
+          "IEF_A": {
+            "value": 20
+          },
+          "IAA": {
+            "value": 28
+          }
+        }
+      },
+      {
+        "day": "2025-01-29",
+        "last_metrics": {
+          "sleep_h": 8.0,
+          "hrv_ms": 45,
+          "fcr_bpm": 60,
+          "vo2": 35.96666666666667
+        },
+        "indicators": {
+          "SRF": {
+            "value": 79
+          },
+          "IEF_A": {
+            "value": 21
+          },
+          "IAA": {
+            "value": 29
+          }
+        }
+      },
+      {
+        "day": "2025-01-30",
+        "last_metrics": {
+          "sleep_h": 7.0,
+          "hrv_ms": 46,
+          "fcr_bpm": 62,
+          "vo2": 36.0
+        },
+        "indicators": {
+          "SRF": {
+            "value": 70
+          },
+          "IEF_A": {
+            "value": 22
+          },
+          "IAA": {
+            "value": 25
+          }
+        }
+      },
+      {
+        "day": "2025-01-31",
+        "last_metrics": {
+          "sleep_h": 7.5,
+          "hrv_ms": 47,
+          "fcr_bpm": 61,
+          "vo2": 36.03333333333333
+        },
+        "indicators": {
+          "SRF": {
+            "value": 71
+          },
+          "IEF_A": {
+            "value": 23
+          },
+          "IAA": {
+            "value": 26
+          }
+        }
+      }
+    ],
+    "months": {
+      "2025-01": {
+        "SSB": {
+          "value": 74,
+          "status": "provisorio_parcial"
+        },
+        "VO2_mediana": 36,
+        "indicadores_medios": {
+          "IEF_A": 22,
+          "SRF": 75,
+          "IAA": 27
+        }
+      }
+    }
+  },
+  "synthetic": true
+}

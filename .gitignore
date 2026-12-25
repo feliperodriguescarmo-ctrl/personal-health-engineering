@@ -1,0 +1,12 @@
+dist/server/
+node_modules/
+.env
+.env.*
+!.env.example
+.dev.vars
+*.local.json
+.openai/
+private/
+exports/
+*.workout
+__pycache__/
